@@ -1,0 +1,1 @@
+Please refer to Scrapy Cluster's RTD [documentation](http://scrapy-cluster.readthedocs.org/en/latest/) for more information.
